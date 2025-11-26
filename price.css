@@ -1,0 +1,47 @@
+body{
+    background-color : rgba(16, 41, 75);
+    }
+
+body{
+    color : navy;
+}
+.title{
+    text-align : center;
+    color : white;
+    font-size : 30px;
+    font-family : "Pretendard";
+    width : 500px;
+    margin : 0 auto;
+    padding-bottom : 10px;
+    border-bottom : 1px solid white;
+}
+
+.ex{
+    background-color:white;
+    display : flex;
+    height : 300px;
+    align-items : center;
+    border-radius : 5px;
+    margin : 20px;
+}
+
+.ex > *{
+    border : 2px solid white;
+    height : 90%;
+
+}
+
+.ex_title{
+    align-items : center;
+    margin : 10px;
+    color : rgb(30, 30, 30);
+    font-weight : bold;
+}
+
+.ex_img{
+    margin : 10px;
+}
+
+.ex2_all, .ex1_all {
+    margin : 10px;
+}
